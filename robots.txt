@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://petekor.github.io/petekor/sitemap.txt
